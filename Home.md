@@ -1,5 +1,6 @@
 Los componentes del grupo para realizar la Práctica 2 somos Ester Moncho Escrivá y Ronny Merchán Ponce
 
+
 Los ficheros que se incluyen son:
 
 -Documento PDF Práctica_2 con las respuestas a las preguntas de la Práctica 2. 
